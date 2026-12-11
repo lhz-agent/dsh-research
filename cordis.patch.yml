@@ -2,8 +2,8 @@
 # 只负责把插件本体的 host 行插进来；不碰 profile 的 package.json。
 #
 # 可调项：
-#   enabled       总开关。false = 闸门完全不起作用（出问题时的逃生口）
-#   windowMinutes 多久之内算"查过"
+#   enabled       允许 /research start 按会话开启。true 不会默认开启闸门。
+#   windowMinutes 草稿对应的成功查阅有效期；0 关闭闸门
 #   maxBlocks     同一 agent 最多拦几次，超过就放行
 #   file          站点文件路径，留空 = ~/.dsh/research/sites.json
 - insert:

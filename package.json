@@ -1,11 +1,13 @@
 {
   "name": "dsh-research",
-  "version": "0.1.0",
+  "version": "0.3.0",
+  "engines": { "dsh": "0.2.3-alpha.4" },
+  "scripts": { "test": "node --test" },
   "private": true,
-  "description": "动手前先上网查社区：右上角维护资料站点清单，未查阅就改文件/跑命令会被拦一次。纯插件实现，不依赖任何外部程序。",
+  "description": "先起草，再只读查社区，比较后改进自己的方案。",
   "meta": {
     "title": "资料网",
-    "description": "动手前先上网查社区：右上角维护资料站点清单，未查阅就改文件/跑命令会被拦一次。纯插件实现，不依赖任何外部程序。"
+    "description": "先起草，再只读查社区，比较后改进自己的方案。"
   },
   "type": "module",
   "main": "lib/host.js",
@@ -26,7 +28,7 @@
     },
     "client": {
       "inject": [
-        "slots"
+        "@deepseek-ai/dsh-client-ui-slots"
       ],
       "platform": "web",
       "immediately": true
